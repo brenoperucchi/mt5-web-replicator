@@ -128,7 +128,7 @@ GEM
     acts-as-taggable-on (13.0.0)
       activerecord (>= 7.1, < 8.2)
       zeitwerk (>= 2.4, < 3.0)
-    addressable (2.9.2)
+    addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     administrate-field-active_storage (0.3.8)
       administrate (>= 0.2.2)
@@ -438,7 +438,7 @@ GEM
       pry (>= 0.13, < 0.15)
     psych (5.1.2)
       stringio
-    public_suffix (5.1.1)
+    public_suffix (7.1.0)
     puma (7.2.1)
       nio4r (~> 2.0)
     pundit (2.4.0)
