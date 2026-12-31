@@ -8,7 +8,7 @@ ruby '3.3.10'
 
 gem 'rails', '~> 8.1.0'
 # Use Puma as the app server
-gem 'puma', '~> 7.0'
+gem 'puma', '~> 7.2'
 # Deploy with Docker containers (see config/deploy.yml).
 gem 'kamal', '~> 2.0', require: false
 # Use SCSS for stylesheets
